@@ -1,0 +1,51 @@
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #A1C4FD, #C2E9FB);
+  margin:0;
+}
+.letters {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+     padding: 20px;
+}
+.letter {
+  height: 80px;
+  border-radius: 15px;
+  font-size: 30px;
+  font-weight: bold;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 6px 0 rgba(0,0,0,0.2);
+  transition: 0.2s;
+}
+
+.letter:hover {
+  transform: scale(1.1);
+}
+
+.letter.active {
+  transform: scale(1.2);
+}
+.imgcont {
+   width: 123px;
+  max-width: 400px;
+  aspect-ratio: 1 / 1; /* Forces the container to be a square */
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden; /
+}
+.imgcont img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.display {
+    margin-top: -80px;
+}
